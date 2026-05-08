@@ -27,6 +27,7 @@ Windows Server 2019. No malicious actor confirmed at this stage.
 
 ## Evidence
 - Wazuh MITRE ATT&CK dashboard showing Defense Evasion tactic
+- <img width="2544" height="1392" alt="image" src="https://github.com/user-attachments/assets/c12f8d8c-0a08-48a7-ba06-35bad1885050" />
 - Alert timeline showing activity at 18:00 UTC
 - Rule level 3 triggered on agent ID 001
 
